@@ -371,6 +371,7 @@
 <polygon points="635.0,461.9 646.0,467.9 635.0,473.9 624.0,467.9" fill="#182022" stroke="#2b3538" stroke-width="0.5"/>
 <polygon points="602.0,467.9 613.0,473.9 602.0,479.9 591.0,473.9" fill="#182022" stroke="#2b3538" stroke-width="0.5"/>
 <polygon points="624.0,467.9 635.0,473.9 624.0,479.9 613.0,473.9" fill="#182022" stroke="#2b3538" stroke-width="0.5"/>
+<polygon points="613.0,473.9 624.0,479.9 613.0,485.9 602.0,479.9" fill="#182022" stroke="#2b3538" stroke-width="0.5"/>
 </g>
 <g>
 <ellipse cx="119.8" cy="138.9" rx="10.2" ry="3.3" fill="#000000" opacity="0.28"/><rect x="115.8" y="132.3" width="4.4" height="5.6" fill="#7b4a24"/><path d="M 118.0 97.2 C 109.5 108.4, 108.8 113.0, 112.8 132.3 L 123.2 132.3 C 127.2 113.0, 126.5 108.4, 118.0 97.2 Z" fill="#50C878" stroke="#2c6e42" stroke-width="0.5" stroke-linejoin="round"/><path d="M 119.5 101.4 C 123.2 108.4, 123.5 113.0, 121.0 129.5" stroke="#8ddba7" stroke-width="0.6" fill="none" opacity="0.55" stroke-linecap="round"/>
