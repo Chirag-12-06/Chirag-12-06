@@ -370,6 +370,7 @@
 <polygon points="613.0,461.9 624.0,467.9 613.0,473.9 602.0,467.9" fill="#182022" stroke="#2b3538" stroke-width="0.5"/>
 <polygon points="635.0,461.9 646.0,467.9 635.0,473.9 624.0,467.9" fill="#182022" stroke="#2b3538" stroke-width="0.5"/>
 <polygon points="602.0,467.9 613.0,473.9 602.0,479.9 591.0,473.9" fill="#182022" stroke="#2b3538" stroke-width="0.5"/>
+<polygon points="624.0,467.9 635.0,473.9 624.0,479.9 613.0,473.9" fill="#182022" stroke="#2b3538" stroke-width="0.5"/>
 </g>
 <g>
 <ellipse cx="108.8" cy="132.9" rx="10.2" ry="3.3" fill="#000000" opacity="0.28"/><rect x="104.8" y="126.4" width="4.4" height="5.6" fill="#7b4a24"/><path d="M 107.0 91.2 C 98.5 102.4, 97.8 107.0, 101.8 126.4 L 112.2 126.4 C 116.2 107.0, 115.5 102.4, 107.0 91.2 Z" fill="#50C878" stroke="#2c6e42" stroke-width="0.5" stroke-linejoin="round"/><path d="M 108.5 95.4 C 112.2 102.4, 112.5 107.0, 110.0 123.5" stroke="#8ddba7" stroke-width="0.6" fill="none" opacity="0.55" stroke-linecap="round"/>
